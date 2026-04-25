@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+.pytest_cache/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Build artifacts
+*.plugin
+*.skill
+dist/
+build/
+
+# Local notes (if you want to keep working notes alongside the plugin)
+NOTES.md
+TODO.md
+.scratch/

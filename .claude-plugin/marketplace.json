@@ -1,0 +1,27 @@
+{
+  "name": "college-plan",
+  "owner": {
+    "name": "Ujjal Bhattacharjee",
+    "url": "https://github.com/ujjalcal"
+  },
+  "plugins": [
+    {
+      "name": "college-plan",
+      "source": "./",
+      "description": "Comprehensive college loan planning skills for parents — loan types, math calculators, FAFSA, repayment & forgiveness, alternatives, hardship paths, and current policy news.",
+      "version": "0.1.0",
+      "author": {
+        "name": "Ujjal Bhattacharjee"
+      },
+      "keywords": [
+        "college",
+        "student-loans",
+        "fafsa",
+        "financial-aid",
+        "parent-plus",
+        "pslf"
+      ],
+      "license": "MIT"
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "name": "college-plan",
+  "version": "0.1.0",
+  "description": "Comprehensive college loan planning skills for parents — loan types, math calculators, FAFSA, repayment & forgiveness, alternatives, hardship paths, and current policy news. Reflects 2026 federal landscape changes (One Big Beautiful Bill Act, SAVE plan ending, new Parent PLUS caps, PSLF rule changes).",
+  "author": {
+    "name": "Ujjal Bhattacharjee",
+    "url": "https://github.com/ujjalcal"
+  },
+  "homepage": "https://github.com/ujjalcal/college-plan",
+  "repository": "https://github.com/ujjalcal/college-plan",
+  "keywords": [
+    "college",
+    "student-loans",
+    "fafsa",
+    "financial-aid",
+    "parent-plus",
+    "pslf",
+    "education-finance",
+    "529",
+    "scholarships"
+  ],
+  "license": "MIT"
+}
