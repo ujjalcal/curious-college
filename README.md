@@ -9,13 +9,13 @@ There are two ways to install:
 **1. From this GitHub repo (Claude Code):**
 
 ```
-/plugin marketplace add ujjalcal/college-plan
-/plugin install college-plan@college-plan
+/plugin marketplace add ujjalcal/curious-college
+/plugin install college-plan@curious-college
 ```
 
 **2. From a `.plugin` file (Cowork or Claude Code):**
 
-Download the `college-plan.plugin` file from the [Releases](https://github.com/ujjalcal/college-plan/releases) page, open it in Claude, and click "Install plugin".
+Download the `college-plan.plugin` file from the [Releases](https://github.com/ujjalcal/curious-college/releases) page, open it in Claude, and click "Install plugin".
 
 Either way, all seven skills register at once and activate automatically based on your questions — no need to invoke them manually.
 
